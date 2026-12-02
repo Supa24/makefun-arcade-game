@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shardstorm — Prism Warden Arena</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070f; }
+  #game {
+    position: fixed; inset: 0; margin: auto; display: block; touch-action: none;
+    width: min(100vw, 133.333vh); height: min(100vh, 75vw);
+    box-shadow: 0 0 60px rgba(57, 230, 255, 0.12);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="720" aria-label="Shardstorm: fly with WASD or arrow keys, aim with the mouse, click or hold Space to fire, gather sparks to raise your combo"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
